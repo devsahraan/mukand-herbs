@@ -1,0 +1,17 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.navbar{
+    padding: 0px;
+    margin: 0px;
+}
+
+.top-place{
+    width: 100%;
+    padding: 10px 20px 3px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
