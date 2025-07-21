@@ -1,0 +1,41 @@
+.carousel-container-t {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.caro-co {
+    margin-left: 140px;
+    font-family: Poppins;
+    animation-duration: 500;
+}
+
+.caro-co h1 {
+    font-size: 53px;
+}
+
+.caro-co span {
+    font-size: 20px;
+}
+
+.caro-co button {
+    margin-top: 30px;
+    padding: 14px 20px;
+    border-radius: 50px;
+    background-color: rgb(121, 162, 6);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.5s ease-in-out;
+    display: block;
+}
+
+.caro-co button:hover {
+    background-color: black;
+    color: white;
+    transition: 0.5s ease-in-out;
+}
