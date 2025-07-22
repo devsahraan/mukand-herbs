@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import React, { useEffect ,useRef } from "react";
 import "../components/Navbar.css"
 import { Link , useNavigate } from "react-router-dom";
 
@@ -6,13 +6,17 @@ function Navbar({setProgress}) {
   let navigate = useNavigate()
 
   const handleprogress = (progress,url) => {
-    setProgress(85)
+   
+    setProgress(0)
+    setProgress(progress)
     const timer = setTimeout(() => {
       setProgress(100);
       navigate(url);
     }, 1000);
 
   }
+
+ 
   
  
 
@@ -21,7 +25,8 @@ function Navbar({setProgress}) {
       <div className="top-place">
         <div className="topleft-side">
           <div className="logo">
-            <img src="/logo.png" alt="" id="logo" height={65} />
+            <img src="/logo.png" alt="" className="logo1" id="logo" height={65} />
+            <img src="/logo2.png" alt="" className="logo2"></img>
           </div>
         </div>
         <div className="topright-side">
@@ -112,27 +117,27 @@ function Navbar({setProgress}) {
           <div className="link">
             <ul>
               <li>
-                <Link onClick={() => handleprogress(80,"/")}>
+                <Link onClick={() => handleprogress(85,"/")}>
                   Home
                 </Link>
               </li>
               <li>
-                <Link  onClick={() => handleprogress(80,"/shop")} >
+                <Link  onClick={() => handleprogress(85,"/shop")} >
                   Shop
                 </Link>
               </li>
               <li>
-                <Link onClick={() => handleprogress(80,"/blogs")}>
+                <Link onClick={() => handleprogress(85,"/blogs")}>
                   Blogs
                 </Link>
               </li>
               <li>
-                <Link onClick={() => handleprogress(80,"/contactus")}>
+                <Link onClick={() => handleprogress(85,"/contactus")}>
                   Contact Us
                 </Link>
               </li>
               <li>
-               <Link onClick={() => handleprogress(80,"/aboutus")}>
+               <Link onClick={() => handleprogress(85,"/aboutus")}>
                   About Us
                 </Link>
               </li>

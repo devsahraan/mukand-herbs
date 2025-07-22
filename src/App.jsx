@@ -1,11 +1,11 @@
 import Navbar from "./components/Navbar";
-import Home from "./pages/home";
 import Routing from "./routes/Routing.jsx";
 import LoadingBar from "react-top-loading-bar";
 import { useState } from "react";
 
 function App() {
    const [progress, setProgress] = useState(0);
+
   return (
     <>
      <LoadingBar

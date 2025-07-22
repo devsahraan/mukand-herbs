@@ -39,3 +39,50 @@
     color: white;
     transition: 0.5s ease-in-out;
 }
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 796px) {
+   
+
+
+
+    .carousel-item {
+        height: 300px;
+    }
+
+    .carousel-item img {
+        object-fit: cover;
+        height: 100%;
+        width: 100%;
+    }
+
+  
+
+
+
+    .caro-co {
+        margin-left: 20px;
+    }
+
+    .caro-co h1 {
+        font-size: 26px;
+    }
+
+    
+
+
+
+
+}
+
+
+

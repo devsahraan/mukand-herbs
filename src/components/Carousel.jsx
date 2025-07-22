@@ -3,8 +3,19 @@ import image1 from "/slider1.jpg"
 import image2 from "/slider2.jpg"
 import image3 from "/slider3.jpg"
 import "../components/Carousel.css"
+import { useNavigate } from 'react-router-dom'
 
-function Carousel() {
+function Carousel({setProgress}) {
+    const navigate = useNavigate()
+
+    const handleprogress = (progress,url) => {
+        setProgress(progress)
+        const timer = setTimeout(() => {
+          setProgress(100);
+          navigate(url);
+        }, 1000);
+    
+      }
   return (
     <>
         <div id="carouselExampleControlsNoTouching" className="carousel slide carousel-fade" data-bs-touch="false" data-bs-ride="carousel">
@@ -20,7 +31,7 @@ function Carousel() {
                         <div className="caro-co animate__animated animate__zoomIn">
                             <h1>BIG SALE</h1>
                             <span>Discount <span>20% off For MukandHerb Members</span></span>
-                            <button>Disvover Now</button>
+                            <button onClick={()=> handleprogress(85,"/shop")}>Discover Now</button>
                         </div>
                     </div>
                 </div>
@@ -30,7 +41,7 @@ function Carousel() {
                         <div className="caro-co animate__animated animate__zoomIn">
                             <h1>BIG SALE</h1>
                             <span>Discount <span>20% off For MukandHerb Members</span></span>
-                            <button>Disvover Now</button>
+                            <button onClick={()=> handleprogress(85,"/shop")}>Discover Now</button>
                         </div>
                     </div>
                 </div>
@@ -40,7 +51,7 @@ function Carousel() {
                         <div className="caro-co animate__animated animate__zoomIn">
                             <h1>BIG SALE</h1>
                             <span>Discount <span>20% off For MukandHerb Members</span></span>
-                            <button>Disvover Now</button>
+                            <button onClick={()=> handleprogress(85,"/shop")}>Discover Now</button>
                         </div>
                     </div>
                 </div>

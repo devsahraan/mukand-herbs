@@ -1,0 +1,65 @@
+.section-03 {
+    display: flex;
+    justify-content: space-around;
+    font-family: "Poppins", sans-serif;
+    margin: auto;
+    padding: 0px 10px;
+    width: fit-content;
+    width: 90%;
+}
+
+.box-deliver {
+    display: flex;
+    align-items: center;
+    width: 350px;
+    padding: 0px 13px;
+    word-break: break;
+}
+
+.ship-text {
+    margin-left: 10px;
+}
+
+.ship-text h6 {
+    font-size: 18px;
+}
+
+.ship-text p {
+    font-size: 16px;
+}
+
+
+
+@media screen and (max-width: 796px) {
+    .section-03 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .box-deliver {
+        flex-direction: column;
+    }
+
+    .ship-text {
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .ship-text h6 {
+        font-size: 21px;
+    }
+
+    .ship-text p {
+        font-size: 18px;
+    }
+
+
+
+   
+
+
+
+}
+
