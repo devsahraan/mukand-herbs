@@ -8,8 +8,8 @@ function Home({setProgress}) {
   return (
     <>
     <Carousel setProgress={setProgress}></Carousel>
-    <Section1></Section1>
-    <Section2></Section2>
+    <Section1 ></Section1>
+    <Section2 setProgress={setProgress}></Section2>
     <Section3></Section3>
     </>
   )

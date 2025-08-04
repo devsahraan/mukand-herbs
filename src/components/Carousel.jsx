@@ -4,18 +4,11 @@ import image2 from "/slider2.jpg"
 import image3 from "/slider3.jpg"
 import "../components/Carousel.css"
 import { useNavigate } from 'react-router-dom'
+import useProgressbar from '../hooks/useProgress'
 
 function Carousel({setProgress}) {
-    const navigate = useNavigate()
-
-    const handleprogress = (progress,url) => {
-        setProgress(progress)
-        const timer = setTimeout(() => {
-          setProgress(100);
-          navigate(url);
-        }, 1000);
-    
-      }
+   
+    const handleprogress = useProgressbar({setProgress})
   return (
     <>
         <div id="carouselExampleControlsNoTouching" className="carousel slide carousel-fade" data-bs-touch="false" data-bs-ride="carousel">

@@ -1,24 +1,16 @@
-import React, { useEffect ,useRef } from "react";
+import React, { useEffect ,useRef, useState} from "react";
 import "../components/Navbar.css"
 import { Link , useNavigate } from "react-router-dom";
+import useProgressbar from "../hooks/useProgress";
+import MyModal from "./Modal"
 
 function Navbar({setProgress}) {
-  let navigate = useNavigate()
-
-  const handleprogress = (progress,url) => {
-   
-    setProgress(0)
-    setProgress(progress)
-    const timer = setTimeout(() => {
-      setProgress(100);
-      navigate(url);
-    }, 1000);
-
-  }
-
- 
   
- 
+  const handleprogress = useProgressbar({setProgress})
+  const [showModal, setShowModal] = useState(false);
+
+  const handleShow = () => setShowModal(true);
+  const handleClose = () => setShowModal(false);
 
   return (
     <nav className="navbar p-0">
@@ -50,7 +42,7 @@ function Navbar({setProgress}) {
             </div>
           </div>
           <div className="icons-buttons ms-2 ">
-            <div className="wishlist ms-2 position-relative">
+            <div className="wishlist ms-2 position-relative" onClick={()=> handleprogress(85,"/wishlist")}>
               <lord-icon
                 src="https://cdn.lordicon.com/jjoolpwc.json"
                 trigger="hover"
@@ -58,7 +50,7 @@ function Navbar({setProgress}) {
               ></lord-icon>
               <div className="number-things">0</div>
             </div>
-            <div className="cart ms-2 mb-2 position-relative">
+            <div className="cart ms-2 mb-2 position-relative" onClick={()=> handleprogress(85,"/cart")}>
               <lord-icon
                 src="https://cdn.lordicon.com/odavpkmb.json"
                 trigger="hover"
@@ -79,7 +71,8 @@ function Navbar({setProgress}) {
                 style={{width:"40px",height:"40px"}}
               ></lord-icon>
             </div> */}
-            <button className="ms-2 button">Sign In</button>
+            <button className="ms-2 button" onClick={handleShow}>Sign In</button>
+            <MyModal show={showModal} handleClose={handleClose}></MyModal>
             <button className="ms-2 button">Sign Up</button>
             {/* <div class="container23233 ms-3" onclick="myFunction(this)">
               <div class="bar1"></div>
