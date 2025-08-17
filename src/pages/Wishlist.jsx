@@ -1,10 +1,13 @@
 import React from 'react'
+import WishlistTable from '../components/Wishlist/WishlistTable'
+import HeadingSection from '../components/Main/HeadingSection'
 
 function Wishlist() {
   return (
-    <div>
-      <p>Wishlist</p>
-    </div>
+    <>
+    <HeadingSection title="Wishlist" paragraph="Home/ Wishlist"></HeadingSection>
+    <WishlistTable></WishlistTable>
+    </>
   )
 }
 

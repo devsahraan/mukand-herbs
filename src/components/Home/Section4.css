@@ -1,0 +1,107 @@
+.heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Baloo Bhaijaan 2", sans-serif;
+    font-size: 24px;
+    flex-direction: column;
+    width: 90%;
+    text-align: center;
+    margin: 60px auto auto;
+}
+
+.vertical-line {
+    width: 100px;
+    height: 2px;
+    background-color: black;
+}
+
+.product-box {
+    border: 1px solid rgb(225, 225, 225);
+    height: fit-content;
+    /* margin: 0px 10px 10px 10px; */
+    padding: 10px 0px;
+    margin-bottom: 18px;
+    border-radius: 6px;
+    transition: 0.5s ease-in-out;
+    overflow: hidden;
+}
+
+.prod-name-price {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 15px;
+    margin-top: 20px;
+    font-weight: 500;
+    font-size: 19px;
+}
+
+.prod-desc {
+    padding: 0px 15px;
+
+}
+
+.prod-desc p {
+    word-break: break-all;
+}
+
+.add-to-cart {
+    padding: 0px 15px;
+    display: flex;
+}
+
+
+.btn-w-h {
+    height: 53px;
+    width: 53px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.slider-101,
+.slider-102 {
+    padding: 40px 43px;
+}
+
+
+        .swiper-navBtn {
+            color: #000;
+            height: 50px;
+            width: 50px;
+            background: #fff;
+            border-radius: 50%;
+
+        }
+
+        .sw-bt1 {
+            position: absolute;
+            top: 340px;
+        }
+
+        .sw-bt2 {
+            position: absolute;
+            top: 160px;
+        }
+
+        .swiper-navBtn::before,
+        .swiper-navBtn::after {
+            font-size: 24px;
+        }
+
+        .swiper-pagination-bullet {
+            background-color: #f22e3e;
+        }
+
+        @media screen and (max-width: 768px) {
+            .swiper-navBtn {
+                display: none;
+            }
+        }
+
+        .swiper-pagination2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 16px;
+}
+    

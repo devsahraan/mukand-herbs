@@ -2,9 +2,9 @@ import React from 'react'
 import image1 from "/slider1.jpg"
 import image2 from "/slider2.jpg"
 import image3 from "/slider3.jpg"
-import "../components/Carousel.css"
+import "../Main/Carousel.css"
 import { useNavigate } from 'react-router-dom'
-import useProgressbar from '../hooks/useProgress'
+import useProgressbar from '../../hooks/useProgress'
 
 function Carousel({setProgress}) {
    

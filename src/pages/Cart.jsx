@@ -1,10 +1,15 @@
 import React from 'react'
+import HeadingSection from '../components/Main/HeadingSection'
+import ShopTable from '../components/Cart/CartTable'
+import CartTable from '../components/Cart/CartTable'
 
 function Cart() {
   return (
-    <div>
-      <p>Cart</p>
-    </div>
+    <>
+    
+    <HeadingSection title="Cart" paragraph="Home/ Shopping Cart" ></HeadingSection>
+    <CartTable></CartTable>
+    </>
   )
 }
 

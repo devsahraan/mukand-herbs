@@ -1,16 +1,22 @@
 import React, { useEffect ,useRef, useState} from "react";
-import "../components/Navbar.css"
+import "../Main/Navbar.css"
 import { Link , useNavigate } from "react-router-dom";
-import useProgressbar from "../hooks/useProgress";
-import MyModal from "./Modal"
+import useProgressbar from "../../hooks/useProgress";
+import LoginModal from "./LoginModal"
+import RegisterModal from "./RegisterModal"
 
 function Navbar({setProgress}) {
   
   const handleprogress = useProgressbar({setProgress})
-  const [showModal, setShowModal] = useState(false);
+  const [loginModal, setloginModal] = useState(false);
 
-  const handleShow = () => setShowModal(true);
-  const handleClose = () => setShowModal(false);
+  const handleloginShow = () => setloginModal(true);
+  const handleloginClose = () => setloginModal(false);
+
+  const [registerModal, setregisterModal] = useState(false);
+
+  const handleregisterShow = () => setregisterModal(true);
+  const handleregisterClose = () => setregisterModal(false);
 
   return (
     <nav className="navbar p-0">
@@ -71,9 +77,10 @@ function Navbar({setProgress}) {
                 style={{width:"40px",height:"40px"}}
               ></lord-icon>
             </div> */}
-            <button className="ms-2 button" onClick={handleShow}>Sign In</button>
-            <MyModal show={showModal} handleClose={handleClose}></MyModal>
-            <button className="ms-2 button">Sign Up</button>
+            <button className="ms-2 button" onClick={handleloginShow}>Sign In</button>
+            <LoginModal show={loginModal} handleClose={handleloginClose}></LoginModal>
+            <button className="ms-2 button" onClick={handleregisterShow}>Sign Up</button>
+            <RegisterModal show={registerModal} handleClose={handleregisterClose}></RegisterModal>
             {/* <div class="container23233 ms-3" onclick="myFunction(this)">
               <div class="bar1"></div>
               <div class="bar2"></div>

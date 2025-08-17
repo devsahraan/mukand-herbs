@@ -1,0 +1,75 @@
+.product-remove{
+    min-width: 100px;
+    text-align: center;
+}
+
+.table{
+    font-family: "poppins";
+}
+
+
+
+td, th {
+    vertical-align: middle !important;
+}
+td img {
+    display: block;
+    margin: 0 auto;
+}
+
+#quant{
+    width: 49px;
+    text-align: center;
+    border: 1px solid silver;
+    height: 35px;
+    outline: none;
+}
+
+.cart-total{
+    border: 1px solid rgb(43, 43, 43);
+}
+
+.cart-cont{
+    margin-top: 20px;
+
+}
+
+.total-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 12px;
+    margin-bottom: 10px;
+}
+
+.increase{
+    font-size: 18px;
+}
+
+.w-90{
+    width: 90%;
+    
+}
+
+
+.checkout_btn{
+    padding: 3px 7px 8px 0px;
+    display: flex;
+    justify-content: end;
+}
+.checkout-btn{
+    background-color: rgb(121, 162, 6);
+    transition: 0.4s ease-in-out;
+}
+
+.checkout-btn:hover{
+    background-color: black;
+    transition: 0.4s ease-in-out;
+}
+
+.table td, .table th {
+    white-space: nowrap;  /* Prevent text from wrapping */
+  }
+  .table td {
+    min-width: 150px;  /* Optional: Set a minimum width for table cells */
+  }

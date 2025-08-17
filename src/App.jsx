@@ -1,4 +1,4 @@
-import Navbar from "./components/Navbar";
+import Navbar from "./components/Main/Navbar";
 import Routing from "./routes/Routing.jsx";
 import LoadingBar from "react-top-loading-bar";
 import { useState } from "react";
