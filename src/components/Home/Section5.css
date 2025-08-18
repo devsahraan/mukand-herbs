@@ -4,6 +4,24 @@
     border-top-right-radius: 13px;
 }
 
+.heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "lora", sans-serif;
+    font-size: 24px;
+    flex-direction: column;
+    width: 90%;
+    text-align: center;
+    margin: 60px auto auto;
+}
+
+.vertical-line {
+    width: 100px;
+    height: 2px;
+    background-color: black;
+}
+
 .blog-title-date {
     padding-left: 5px;
 }
@@ -18,11 +36,9 @@
     margin-top: 9px;
 }
 
-.slider-102 {
-    padding: 40px 43px;
-}
 
-.container23{
+
+.container233{
     padding-bottom: 45px;
 }
 

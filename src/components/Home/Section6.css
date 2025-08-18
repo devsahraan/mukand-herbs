@@ -1,0 +1,43 @@
+.box-review{
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.userReviews{
+    margin: 40px 43px;
+
+}
+
+.center-review{
+    width: 80%;
+    height: 100%;
+}
+
+.user-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.review-desc{
+    margin-top: 30px;
+    font-family: poppins;
+    color: grey;
+    text-align: center;
+    font-style: italic;
+}
+
+.rating{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ .rating i { 
+    color: #f59e0b; 
+    margin-right: 2px;
+  }
+
+  

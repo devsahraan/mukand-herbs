@@ -41,7 +41,7 @@ function Section5() {
         <div className="vertical-line"></div>
       </div>
       <div className="slider-102">
-        <div className="container23 swiper swiper-container-1">
+        <div className="container233 swiper swiper-container-1">
           <div className="slide-container anothers swiper-initialized swiper-horizontal swiper-pointer-events swiper-backface-hidden">
             <div
               className="card-wrapper swiper-wrapper"
