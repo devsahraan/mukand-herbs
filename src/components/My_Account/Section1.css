@@ -1,0 +1,49 @@
+.my-account{
+    display: flex;
+    width: 85%;
+    margin: 20px auto ;
+}
+
+.account-left{
+    width: 25%;
+}
+
+.choose-btn{
+    background-color: #222222;
+    color: white;
+    padding: 9px 10px;
+    border-radius: 5px;
+    margin: 10px 0px;
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.account-right{
+    padding: 9px 30px;
+    width: 75%;
+}
+
+
+.dash1 , .dash2 , .dash3{
+    flex-direction: column;
+}
+
+.h-g{
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0px;
+}
+
+.h-g label{
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.h-g input{
+    border: 1px solid silver;
+    height: 40px;
+    font-size: 15px;
+    outline: none;
+    text-indent: 10px;
+}

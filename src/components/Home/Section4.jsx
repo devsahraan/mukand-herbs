@@ -1,9 +1,13 @@
 import React, { useEffect } from "react";
 import "./Section4.css";
 import Swiper from 'https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.mjs'
+import useProgressbar from "../../hooks/useProgress";
 
 
-function Section4() {
+function Section4({setProgress}) {
+
+  const handleprogress = useProgressbar({setProgress})
+
   
  useEffect(() => {
     // First slider
@@ -82,7 +86,7 @@ function Section4() {
                 </div>
                 <div className="prod-name-price">
                   <span>Kalonji Seeds</span>
-                  <span>PKR : 500</span>
+                  <span>PKR : 600</span>
                 </div>
                 <div className="prod-desc">
                   <p>
@@ -105,7 +109,7 @@ function Section4() {
                       style={{ width: "48px", height: "48px" }}
                     />
                   </button>
-                  <button className="btn btn-w-h main-btn rounded-circle d-flex align-items-center">
+                  <button  className="btn btn-w-h main-btn rounded-circle d-flex align-items-center" onClick={()=>handleprogress(85,"/product-details")}>
                     <lord-icon
                       src="https://cdn.lordicon.com/vfczflna.json"
                       trigger="hover"

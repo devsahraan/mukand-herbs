@@ -1,0 +1,85 @@
+.checkout-div{
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: 30px auto;
+}
+
+.checkout-left{
+    width: 48%;
+}
+
+.checkout-right{
+    width: 48%;
+}
+
+.check-heading{
+    background-color: #222222;
+    color: white;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: left;
+    padding: 7px 9px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.checkout-form form{
+    width: 100%;
+}
+
+.h-r-f{
+    display: flex;
+    justify-content: space-between;
+}
+
+.f-name , .l-name , .phone , .email{
+    display: flex;
+    flex-direction: column;
+    width: 48%;
+}
+
+.checkout-form label{
+    margin: 8px 0px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.checkout-form  input , select{
+    border:  1px solid #e1e1e1;
+    height: 40px;
+    outline : none;
+    text-indent: 10px;
+    font-size: 14px;
+}
+
+.v-r-f{
+    display: flex;
+    flex-direction: column;
+}
+
+.company-name , .province-name , .city-name , .address , .order-notes{
+    display: flex;
+    flex-direction: column;
+}
+
+tr{
+    font-size: 15px;
+  
+}
+
+
+
+.bold-500{
+    font-weight: 500;
+}
+
+.bold-600{
+    font-weight: 630;
+}
+
+.c-op label{
+    font-weight: 490;
+    font-size: 17px;
+}

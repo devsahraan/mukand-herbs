@@ -1,0 +1,102 @@
+.product-detail-box{
+    width: 90%;
+    display: flex;
+    justify-content: center;
+}
+
+.product-detail-left{
+    width: 50%;
+}
+.prod-images-all{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0f0f0;
+    height: 400px;
+}
+
+.product-detail-left img{
+    height: 340px;
+}
+
+.product-detail-right{
+    width: 50%;
+
+}
+
+.quantity label{
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.quantity input{
+    width: 120px;
+    height: 40px;
+    border: 2px solid #f0f0f0;
+    outline: none;
+    text-indent: 10px;
+    transition: 0.4s ease-in-out;
+
+}
+
+.quantity input:focus{
+    border-color: #00A97F;
+    transition: 0.4s ease-in-out;
+}
+
+.quantity button{
+    width: 200px;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    background-color: #00A97F;
+    color: white;
+    transition: 0.5s ease-in-out;
+
+}
+
+.quantity button:hover{
+    background-color: black;
+    transition: 0.5s ease-in-out;
+}
+
+.addtowish{
+    transition: 0.4s ease-in-out;
+
+}
+.addtowish:hover{
+    color: #00A97F;
+    transition: 0.4s ease-in-out;
+    cursor: pointer;
+
+}
+
+.product-name{
+    transition: 0.4s ease-in-out;
+
+}
+.product-name:hover{
+    color: #00A97F;
+    transition: 0.4s ease-in-out;
+    cursor: pointer;
+}
+
+.image-changer{
+    display: flex;
+    justify-content: center;
+}
+.imagechangebox{
+    width: 90px;
+    height: 90px;
+    margin: 10px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.imagechangebox img{
+    height : 80px;
+    animation-duration: 2s
+}

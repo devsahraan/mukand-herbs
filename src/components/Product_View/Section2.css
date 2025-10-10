@@ -1,0 +1,146 @@
+.review-desc11{
+    width: 90%;
+    transition: 0.5s ease-in-out;
+
+}
+
+.review-tabs{
+    display: flex;
+    width: 90%;
+    margin:10px auto;
+}
+
+
+
+.review-tabs h5{
+    list-style: none;
+    font-weight: 600;
+    margin-right: 25px;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.w-90{
+    width: 90%;
+    margin: auto;
+}
+
+.description-w{
+    width: 90%;
+    margin: auto;
+    transition: 0.5s ease-in-out;
+
+}
+
+.description-w ul li{
+    margin-top: 10px;
+    list-style:disc;
+}
+
+.review-w{
+    width: 90%;
+    margin: auto;
+    transition: 0.5s ease-in-out;
+
+}
+
+.review-box{
+    display: flex;
+    flex-direction: column;
+}
+
+.review-box label{
+    font-weight: 590;
+
+}
+.review-box textarea{
+    height: 150px;
+    resize: none;
+    outline: none;
+
+}
+
+.review-box button{
+    width: 88px;
+}
+
+
+
+.review-boxer , .not-found{
+    padding: 10px;
+}
+
+.related-product{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.slider-103 {
+    padding: 40px 63px;
+}
+
+.container23{
+    padding-bottom: 20px;
+}
+
+.review-top{
+    display: flex;
+    justify-content: space-between;
+    margin: 0px;
+}
+
+/* --- Active Tab Highlight Effect --- */
+.review-tabs h5 {
+  position: relative;
+  transition: color 0.3s ease-in-out;
+}
+
+.review-tabs h5:hover {
+  color: green;
+}
+
+/* When tab is active */
+.active-tab {
+  color: green;
+}
+
+/* Animated underline for active tab */
+.active-tab::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  background-color: green;
+  border-radius: 5px;
+  animation: slideIn 0.3s ease-in-out forwards;
+}
+
+@keyframes slideIn {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+/* --- Smooth fade/slide animation for tab content --- */
+.description-w,
+.review-w {
+  animation: fadeSlide 0.4s ease;
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

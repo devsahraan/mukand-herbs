@@ -1,0 +1,72 @@
+.contact-container{
+    display: flex;
+    margin: auto;
+    width: 90%;
+}
+
+.contact-left{
+    width: 50%;
+}
+
+.contact-desc{
+    font-size: 15px;
+}
+
+.contact-right{
+    padding-left: 50px;
+    width: 50%;
+
+}
+
+.contact-form{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.contact-row{
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0px;
+}
+
+.contact-row label{
+    font-weight: 700;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.contact-row input{
+    height: 40px;
+    border-style: none;
+    border: 1px solid rgb(195, 200, 204);
+    font-size: 14px;
+    text-indent: 10px;
+}
+
+textarea{
+    resize: none;
+    border: 1px solid rgb(195, 200, 204);
+    outline: none;
+    padding: 5px 10px;
+    font-size: 14px;
+    height: 150px;
+}
+
+@media screen and (max-width:976px){
+    .contact-container{
+        height: auto;
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .contact-left,.contact-right{
+        width: 100%;
+        padding: 0px;
+        margin-bottom: 30px;
+    }
+}
+
+.contact-address{
+   word-break: break-all;
+}

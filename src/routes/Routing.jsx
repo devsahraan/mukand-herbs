@@ -7,6 +7,9 @@ import Aboutus from '../pages/Aboutus'
 import Shop from '../pages/Shop'
 import Cart from '../pages/Cart'
 import Wishlist from '../pages/Wishlist'
+import ProductView from '../pages/ProductView'
+import MyAccount from '../pages/MyAccount'
+import CheckOut from '../pages/CheckOut'
 
 function Routing({setProgress}) {
   return (
@@ -18,6 +21,9 @@ function Routing({setProgress}) {
         <Route path='/shop' element={<Shop setProgress={setProgress}></Shop>}></Route>
         <Route path='/cart' element={<Cart setProgress={setProgress}></Cart>}></Route>
         <Route path='/wishlist' element={<Wishlist setProgress={setProgress}></Wishlist>}></Route>
+        <Route path='/product-details' element={<ProductView setProgress={setProgress}></ProductView>}></Route>
+        <Route path='/my-account' element={<MyAccount setProgress={setProgress}></MyAccount>}></Route>
+        <Route path='/checkout' element={<CheckOut setProgress={setProgress}></CheckOut>}></Route>
     </Routes>
   )
 }
