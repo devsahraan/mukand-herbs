@@ -1,0 +1,42 @@
+.blog-details{
+    margin: 50px auto;
+    width: 90%;
+    display: flex;
+}
+
+.blog-detailer{
+    /* border:1px solid rgb(182, 182, 182); */
+    height: auto;
+    width: 70%;
+}
+
+.search-blog-open{
+    width: 30%;
+    height: 300px;
+    padding-left: 22px;
+}
+
+.blog-heading{
+    font-weight: 600;
+
+}
+
+
+
+.blog-image12 img{
+    width: 100%;
+}
+
+.b-search{
+    display: flex;
+    flex-direction: column;
+}
+
+.b-search input{
+    margin-bottom: 10px;
+    height: 40px;
+    border-style: none;
+    border: 1px solid rgb(208, 210, 212);
+    text-indent: 15px;
+    outline: none;
+}
