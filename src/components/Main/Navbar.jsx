@@ -4,23 +4,36 @@ import { Link, useNavigate } from "react-router-dom";
 import useProgressbar from "../../hooks/useProgress";
 import LoginModal from "./LoginModal";
 import RegisterModal from "./RegisterModal";
+import VerifyModal from "./VerifyOtp";
 
 function Navbar({ setProgress }) {
   const handleprogress = useProgressbar({ setProgress });
   const [loginModal, setloginModal] = useState(false);
-  
-  const [isLoggedIn, setIsLoggedIn] = useState(false);
+  const [registerModal, setregisterModal] = useState(false);
+  const [verifyModal, setverifyModal] = useState(false);
 
   const handleloginShow = () => setloginModal(true);
   const handleloginClose = () => setloginModal(false);
 
-  const [registerModal, setregisterModal] = useState(false);
-
   const handleregisterShow = () => setregisterModal(true);
   const handleregisterClose = () => setregisterModal(false);
 
+  const handleverifyShow = () => setverifyModal(true);
+  const handleverifyClose = () => setverifyModal(false);
+
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
+
+  const handleLoginSuccess = () => {
+    isLogined();
+  };
+
+  const handleLogout = () => {
+    localStorage.removeItem("loggedemail");
+    setIsLoggedIn(false);
+  }
+
   const isLogined = () => {
-    const email = localStorage.getItem("email");
+    const email = localStorage.getItem("loggedemail");
 
     if (email) {
       setIsLoggedIn(true);
@@ -105,15 +118,13 @@ function Navbar({ setProgress }) {
               ></lord-icon>
             </div> */}
             {isLoggedIn ? (
-              <button className="ms-2 button" >
-                Log Out
-              </button>
+              <button className="ms-2 button" onClick={handleLogout}>Log Out</button>
             ) : (
               <>
                 <button className="ms-2 button" onClick={handleloginShow}>
                   Sign In
                 </button>
-                <LoginModal show={loginModal} handleClose={handleloginClose} />
+                <LoginModal show={loginModal} handleClose={handleloginClose} onLoginSuccess={handleLoginSuccess} />
 
                 <button className="ms-2 button" onClick={handleregisterShow}>
                   Sign Up
@@ -121,6 +132,11 @@ function Navbar({ setProgress }) {
                 <RegisterModal
                   show={registerModal}
                   handleClose={handleregisterClose}
+                  openverifyModal={handleverifyShow}
+                />
+                <VerifyModal
+                  show={verifyModal}
+                  handleClose={handleverifyClose}
                 />
               </>
             )}

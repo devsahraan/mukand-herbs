@@ -1,13 +1,18 @@
 // MyModal.js
 import React from 'react';
-import { Modal } from 'react-bootstrap';
+import { Modal, Spinner } from 'react-bootstrap';
 import { registerUser } from '../../api/registerUser';
 import { useState } from 'react';
 import {showSuccess} from '../../hooks/successToast';
+import {showError} from '../../hooks/errorToast';
+import './RegisterModal.css'
 
 
 
-function RegisterModal({ show, handleClose }) {
+function RegisterModal({ show, handleClose , openverifyModal }) {
+
+  const [loading, setLoading] = useState(false);
+
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -25,11 +30,24 @@ function RegisterModal({ show, handleClose }) {
   const handleSubmit = async (e) => {
     e.preventDefault(); 
     try {
+      setLoading(true);
       const result = await registerUser(formData);
-      showSuccess("Registration Successful!");
-      handleClose();
+      if (result.success) {
+      showSuccess("Otp sent to your email");
+      console.log(result);
+      localStorage.setItem("tempemail", result.data.email);
+      handleClose(); 
+      setLoading(false);
+      openverifyModal();
+    } else {
+      setLoading(false);
+
+           showError(result.error || "Registration Failed");
+    }
     } catch (error) {
-      console.error("Registration failed:", error);
+      setLoading(false);
+      showError( "Internal Server Error");
+      
     }
   };
 
@@ -48,11 +66,12 @@ function RegisterModal({ show, handleClose }) {
             <input type="text" name="name" placeholder="Full Name" onChange={handleChange} />
             <input type="email" name="email" placeholder="Email" onChange={handleChange} />
             <input type="password" name="password" placeholder="Password" onChange={handleChange} />
-            {/* <input type="password" name="confirmPassword" placeholder="Confirm Password" onChange={handleChange} /> */}
           </div>
 
           <div className="buttons-c">
-            <button id="bt1" onClick={handleSubmit}>SIGN UP</button>
+            <button id="bt1" onClick={handleSubmit}>SIGN UP {
+              loading ? <Spinner style={{width:"20px",height:"20px"}} animation='border'></Spinner> : ""
+            }</button>
           </div>
 
           <div className="already-account">

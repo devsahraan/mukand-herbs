@@ -39,7 +39,7 @@
 }
 
 .m-h h4 {
-    font-size: 30px;
+    font-size: 35px;
 }
 
 .buttons-c {
@@ -64,6 +64,10 @@
 #bt1 {
     background-color: rgb(47, 47, 47);
     color: white;
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
 }
 
 .buttons-c button {
@@ -71,6 +75,5 @@
     margin: 5px;
     height: 50px;
     border-style: none;
-    transition: 0.5s 
-ease-in-out;
+    transition: 0.5s  ease-in-out;
 }
