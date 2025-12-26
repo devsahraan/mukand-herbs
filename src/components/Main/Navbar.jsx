@@ -1,14 +1,15 @@
-import React, { useEffect ,useRef, useState} from "react";
-import "../Main/Navbar.css"
-import { Link , useNavigate } from "react-router-dom";
+import React, { use, useEffect, useRef, useState } from "react";
+import "../Main/Navbar.css";
+import { Link, useNavigate } from "react-router-dom";
 import useProgressbar from "../../hooks/useProgress";
-import LoginModal from "./LoginModal"
-import RegisterModal from "./RegisterModal"
+import LoginModal from "./LoginModal";
+import RegisterModal from "./RegisterModal";
 
-function Navbar({setProgress}) {
-  
-  const handleprogress = useProgressbar({setProgress})
+function Navbar({ setProgress }) {
+  const handleprogress = useProgressbar({ setProgress });
   const [loginModal, setloginModal] = useState(false);
+  
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
 
   const handleloginShow = () => setloginModal(true);
   const handleloginClose = () => setloginModal(false);
@@ -18,12 +19,32 @@ function Navbar({setProgress}) {
   const handleregisterShow = () => setregisterModal(true);
   const handleregisterClose = () => setregisterModal(false);
 
+  const isLogined = () => {
+    const email = localStorage.getItem("email");
+
+    if (email) {
+      setIsLoggedIn(true);
+    } else {
+      setIsLoggedIn(false);
+    }
+  };
+
+  useEffect(() => {
+    isLogined();
+  }, []);
+
   return (
     <nav className="navbar p-0">
       <div className="top-place">
         <div className="topleft-side">
           <div className="logo">
-            <img src="/logo.png" alt="" className="logo1" id="logo" height={65} />
+            <img
+              src="/logo.png"
+              alt=""
+              className="logo1"
+              id="logo"
+              height={65}
+            />
             <img src="/logo2.png" alt="" className="logo2"></img>
           </div>
         </div>
@@ -48,7 +69,10 @@ function Navbar({setProgress}) {
             </div>
           </div>
           <div className="icons-buttons ms-2 ">
-            <div className="wishlist ms-2 position-relative" onClick={()=> handleprogress(85,"/wishlist")}>
+            <div
+              className="wishlist ms-2 position-relative"
+              onClick={() => handleprogress(85, "/wishlist")}
+            >
               <lord-icon
                 src="https://cdn.lordicon.com/jjoolpwc.json"
                 trigger="hover"
@@ -56,7 +80,10 @@ function Navbar({setProgress}) {
               ></lord-icon>
               <div className="number-things">0</div>
             </div>
-            <div className="cart ms-2 mb-2 position-relative" onClick={()=> handleprogress(85,"/cart")}>
+            <div
+              className="cart ms-2 mb-2 position-relative"
+              onClick={() => handleprogress(85, "/cart")}
+            >
               <lord-icon
                 src="https://cdn.lordicon.com/odavpkmb.json"
                 trigger="hover"
@@ -77,10 +104,26 @@ function Navbar({setProgress}) {
                 style={{width:"40px",height:"40px"}}
               ></lord-icon>
             </div> */}
-            <button className="ms-2 button" onClick={handleloginShow}>Sign In</button>
-            <LoginModal show={loginModal} handleClose={handleloginClose}></LoginModal>
-            <button className="ms-2 button" onClick={handleregisterShow}>Sign Up</button>
-            <RegisterModal show={registerModal} handleClose={handleregisterClose}></RegisterModal>
+            {isLoggedIn ? (
+              <button className="ms-2 button" >
+                Log Out
+              </button>
+            ) : (
+              <>
+                <button className="ms-2 button" onClick={handleloginShow}>
+                  Sign In
+                </button>
+                <LoginModal show={loginModal} handleClose={handleloginClose} />
+
+                <button className="ms-2 button" onClick={handleregisterShow}>
+                  Sign Up
+                </button>
+                <RegisterModal
+                  show={registerModal}
+                  handleClose={handleregisterClose}
+                />
+              </>
+            )}
             {/* <div class="container23233 ms-3" onclick="myFunction(this)">
               <div class="bar1"></div>
               <div class="bar2"></div>
@@ -117,27 +160,21 @@ function Navbar({setProgress}) {
           <div className="link">
             <ul>
               <li>
-                <Link onClick={() => handleprogress(85,"/")}>
-                  Home
-                </Link>
+                <Link onClick={() => handleprogress(85, "/")}>Home</Link>
               </li>
               <li>
-                <Link  onClick={() => handleprogress(85,"/shop")} >
-                  Shop
-                </Link>
+                <Link onClick={() => handleprogress(85, "/shop")}>Shop</Link>
               </li>
               <li>
-                <Link onClick={() => handleprogress(85,"/blogs")}>
-                  Blogs
-                </Link>
+                <Link onClick={() => handleprogress(85, "/blogs")}>Blogs</Link>
               </li>
               <li>
-                <Link onClick={() => handleprogress(85,"/contactus")}>
+                <Link onClick={() => handleprogress(85, "/contactus")}>
                   Contact Us
                 </Link>
               </li>
               <li>
-               <Link onClick={() => handleprogress(85,"/aboutus")}>
+                <Link onClick={() => handleprogress(85, "/aboutus")}>
                   About Us
                 </Link>
               </li>

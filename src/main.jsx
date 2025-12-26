@@ -6,6 +6,7 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap/dist/js/bootstrap.min.js';
 import 'animate.css';
 import AOS from 'aos';
+import axios from 'axios';
 import 'aos/dist/aos.css'; 
 import { BrowserRouter } from 'react-router-dom';
 

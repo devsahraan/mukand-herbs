@@ -3,6 +3,8 @@ import Routing from "./routes/Routing.jsx";
 import LoadingBar from "react-top-loading-bar";
 import { useState } from "react";
 import Footer from "./components/Main/Footer.jsx";
+import { ToastContainer } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
 
 function App() {
    const [progress, setProgress] = useState(0);
@@ -17,6 +19,7 @@ function App() {
       />
       <Navbar setProgress={setProgress}></Navbar>
       <Routing setProgress={setProgress}></Routing>
+      <ToastContainer />
       <Footer></Footer>
     </>
   );
